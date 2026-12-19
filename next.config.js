@@ -117,6 +117,7 @@ const nextConfig = {
     })),
   },
   experimental: {
+    agentUpgrade: 'security',
     serverActions: {
       bodySizeLimit: '4mb',
     },
