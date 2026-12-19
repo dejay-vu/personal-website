@@ -22,6 +22,7 @@ export default defineConfig([
   },
   globalIgnores([
     '.next/**',
+    '.vercel/**',
     'build/**',
     'out/**',
     'next-env.d.ts',
